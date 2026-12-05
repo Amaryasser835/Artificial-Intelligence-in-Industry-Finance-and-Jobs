@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الوظائف | Jobs</title>
+  <meta name="description" content="الذكاء الاصطناعي والوظائف">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-jobs">
+
+  <!-- ===== الهيدر (نفس الكود في كل الصفحات) ===== -->
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="logo" href="index.html"><i></i><span class="ar ">الذكاء الاصطناعي</span><span class="en ">AI Impact</span></a>
+      <nav id="mainNav" aria-label="main">
+        <ul>
+          <li><a href="index.html"><span class="ar ">البحث</span><span class="en ">Research</span></a></li>
+          <li><a href="industry.html"><span class="ar ">الصناعة</span><span class="en ">Industry</span></a></li>
+          <li><a href="finance.html"><span class="ar ">المال</span><span class="en ">Finance</span></a></li>
+          <li><a href="jobs.html"><span class="ar ">الوظائف</span><span class="en ">Jobs</span></a></li>
+          <li><a href="conclusion.html"><span class="ar ">النتائج والتوصيات</span><span class="en ">Results</span></a></li>
+          <li><a href="references.html"><span class="ar ">المراجع</span><span class="en ">References</span></a></li>
+        </ul>
+      </nav>
+      <div class="tools">
+        <button class="btn-lang" id="langBtn" type="button">English</button>
+        <button class="btn-menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero small">
+    <div class="wrap">
+      <span class="kicker"><span class="ar ">الفصل الثالث</span><span class="en ">Chapter 3</span></span>
+      <h1><span class="ar ">الذكاء الاصطناعي والوظائف</span><span class="en ">AI and jobs</span></h1>
+      <p class="lead"><span class="ar ">الذكاء الاصطناعي يغيّر المهام داخل الوظيفة أكثر مما يلغي الوظيفة كلها.</span><span class="en ">AI changes tasks inside a job more than it removes the whole job.</span></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap grid g2">
+      <div>
+        <h2><span class="ar ">كم من وظيفتك يمكن أن تتأتمت؟</span><span class="en ">How much of a job can be automated?</span></h2>
+        <p><span class="ar ">اختر وظيفة لتشاهد تقديرًا بسيطًا لنسبة المهام التي قد تقوم بها الآلة. النسب أمثلة للشرح وليست أرقامًا رسمية.</span><span class="en ">Pick a job to see a simple estimate of how many tasks a machine could do. The values are examples for explanation, not official numbers.</span></p>
+      </div>
+      <div class="tool">
+        <div class="field"><label for="jobSel"><span class="ar ">الوظيفة</span><span class="en ">Job</span></label><select id="jobSel"></select></div>
+        <div><span><span class="ar ">نسبة المهام المعرّضة:</span><span class="en ">Share of tasks exposed:</span></span> <strong id="jobPct">0%</strong></div>
+        <div class="meter"><i id="jobBar"></i></div>
+        <p id="jobNote"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="section-head"><h2><span class="ar ">ثلاث مجموعات</span><span class="en ">Three groups</span></h2></div>
+      <div class="grid g3">
+        <div class="card"><span class="tag"><span class="ar ">تقل</span><span class="en ">Shrinking</span></span><h3><span class="ar ">المهام المتكررة</span><span class="en ">Repeated tasks</span></h3><p><span class="ar ">إدخال البيانات والمراجعة البسيطة والرد على الأسئلة المتشابهة.</span><span class="en ">Data entry, simple checking and answering similar questions.</span><a class="cite" href="references.html#r2">[2]</a></p></div>
+        <div class="card"><span class="tag"><span class="ar ">تزيد</span><span class="en ">Growing</span></span><h3><span class="ar ">وظائف جديدة</span><span class="en ">New jobs</span></h3><p><span class="ar ">محلل بيانات، مهندس ذكاء اصطناعي، متخصص أمن المعلومات.</span><span class="en ">Data analyst, AI engineer, information-security specialist.</span><a class="cite" href="references.html#r2">[2]</a></p></div>
+        <div class="card"><span class="tag"><span class="ar ">تبقى</span><span class="en ">Lasting</span></span><h3><span class="ar ">المهارات الإنسانية</span><span class="en ">Human skills</span></h3><p><span class="ar ">التواصل والإبداع والتفكير وحل المشكلات والتعاطف.</span><span class="en ">Communication, creativity, thinking, problem-solving and empathy.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap grid g2">
+      <div><h2><span class="ar ">ماذا نتعلم للمستقبل؟</span><span class="en ">What should we learn?</span></h2>
+        <p><span class="ar ">لا يلزم أن يصبح الجميع مبرمجين، لكن يجب أن نعرف كيف نستفيد من هذه الأدوات في مجالنا.</span><span class="en ">Not everyone must become a programmer, but we must know how to use these tools in our field.</span></p></div>
+      <ol class="timeline">
+        <li><strong><span class="ar ">افهم الأساسيات</span><span class="en ">Know the basics</span></strong><span class="ar ">كيف يعمل الذكاء الاصطناعي وأين يخطئ.</span><span class="en ">How AI works and where it makes mistakes.</span></li>
+        <li><strong><span class="ar ">جرّب الأدوات</span><span class="en ">Try the tools</span></strong><span class="ar ">استخدمها في مذاكرتك أو مشروعك مع التأكد من المعلومة.</span><span class="en ">Use them for study or projects, and always check the facts.</span></li>
+        <li><strong><span class="ar ">طوّر مهاراتك الإنسانية</span><span class="en ">Build human skills</span></strong><span class="ar ">اللغة والتفكير النقدي والعمل الجماعي.</span><span class="en ">Language, critical thinking and teamwork.</span></li>
+        <li><strong><span class="ar ">استمر في التعلم</span><span class="en ">Keep learning</span></strong><span class="ar ">المجال يتغير بسرعة.</span><span class="en ">The field changes fast.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="box" style="margin-top:0"><h3><span class="ar ">خلاصة الفصل</span><span class="en ">Chapter summary</span></h3>
+        <p><span class="ar ">الوظائف تتغير ولا تختفي كلها. المهام المتكررة تقل، وتظهر وظائف جديدة، والمهارات الإنسانية تبقى مهمة جدًا.</span><span class="en ">Jobs change; they do not all disappear. Repeated tasks decrease, new jobs appear, and human skills stay very important.</span></p></div>
+      <p class="note"><span class="ar ">المصادر المستخدمة في هذا الفصل:</span><span class="en ">Sources used in this chapter:</span> <a class="cite" href="references.html#r1">[1]</a> <a class="cite" href="references.html#r2">[2]</a></p>
+    </div>
+  </section>
+
+  <!-- ===== الفوتر ===== -->
+  <footer>
+    <div class="wrap cols">
+      <div>
+        <strong style="color:#fff"><span class="ar ">الذكاء الاصطناعي في الصناعة والمال والوظائف</span><span class="en ">AI in Industry, Finance & Jobs</span></strong>
+        <p><span class="ar ">بحث دراسي للصف الثاني الثانوي (البكالوريا).</span><span class="en ">A school research project for second-year secondary (Baccalaureate).</span></p>
+      </div>
+      <div>
+        <a href="index.html"><span class="ar ">البحث</span><span class="en ">Research</span></a>
+        <a href="industry.html"><span class="ar ">الصناعة</span><span class="en ">Industry</span></a>
+        <a href="finance.html"><span class="ar ">المال</span><span class="en ">Finance</span></a>
+        <a href="jobs.html"><span class="ar ">الوظائف</span><span class="en ">Jobs</span></a>
+        <a href="conclusion.html"><span class="ar ">النتائج والتوصيات</span><span class="en ">Results</span></a>
+        <a href="references.html"><span class="ar ">المراجع</span><span class="en ">References</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

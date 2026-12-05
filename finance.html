@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>المال | Finance</title>
+  <meta name="description" content="الذكاء الاصطناعي والمال">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-finance">
+
+  <!-- ===== الهيدر (نفس الكود في كل الصفحات) ===== -->
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="logo" href="index.html"><i></i><span class="ar ">الذكاء الاصطناعي</span><span class="en ">AI Impact</span></a>
+      <nav id="mainNav" aria-label="main">
+        <ul>
+          <li><a href="index.html"><span class="ar ">البحث</span><span class="en ">Research</span></a></li>
+          <li><a href="industry.html"><span class="ar ">الصناعة</span><span class="en ">Industry</span></a></li>
+          <li><a href="finance.html"><span class="ar ">المال</span><span class="en ">Finance</span></a></li>
+          <li><a href="jobs.html"><span class="ar ">الوظائف</span><span class="en ">Jobs</span></a></li>
+          <li><a href="conclusion.html"><span class="ar ">النتائج والتوصيات</span><span class="en ">Results</span></a></li>
+          <li><a href="references.html"><span class="ar ">المراجع</span><span class="en ">References</span></a></li>
+        </ul>
+      </nav>
+      <div class="tools">
+        <button class="btn-lang" id="langBtn" type="button">English</button>
+        <button class="btn-menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero small">
+    <div class="wrap">
+      <span class="kicker"><span class="ar ">الفصل الثاني</span><span class="en ">Chapter 2</span></span>
+      <h1><span class="ar ">الذكاء الاصطناعي والمال</span><span class="en ">AI and finance</span></h1>
+      <p class="lead"><span class="ar ">كيف تستخدم البنوك والشركات الذكاء الاصطناعي لحماية الأموال واتخاذ قرارات أفضل؟</span><span class="en ">How do banks and companies use AI to protect money and make better decisions?</span></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head"><h2><span class="ar ">أربعة استخدامات</span><span class="en ">Four uses</span></h2></div>
+      <div class="grid g4">
+        <div class="card"><span class="tag"><span class="ar ">أمان</span><span class="en ">Security</span></span><h3><span class="ar ">كشف الاحتيال</span><span class="en ">Fraud detection</span></h3><p><span class="ar ">إذا ظهرت عملية غير عادية على بطاقتك، مثل شراء من بلد بعيد فجأة، يوقفها النظام ويسألك.</span><span class="en ">If an unusual payment appears on your card, like a sudden purchase from a far country, the system stops it and asks you.</span></p></div>
+        <div class="card"><span class="tag"><span class="ar ">قروض</span><span class="en ">Loans</span></span><h3><span class="ar ">تقييم العملاء</span><span class="en ">Checking customers</span></h3><p><span class="ar ">يحلل النظام دخل العميل وسجل السداد ليقدّر هل يستطيع إرجاع القرض.</span><span class="en ">The system studies income and repayment history to estimate whether a customer can repay a loan.</span></p></div>
+        <div class="card"><span class="tag"><span class="ar ">أسواق</span><span class="en ">Markets</span></span><h3><span class="ar ">التداول الآلي</span><span class="en ">Automatic trading</span></h3><p><span class="ar ">برامج تشتري وتبيع الأسهم بسرعة كبيرة بناءً على الأسعار والأخبار.</span><span class="en ">Programs buy and sell shares very fast based on prices and news.</span></p></div>
+        <div class="card"><span class="tag"><span class="ar ">خدمة</span><span class="en ">Service</span></span><h3><span class="ar ">المساعد الافتراضي</span><span class="en ">Virtual assistant</span></h3><p><span class="ar ">روبوت محادثة يجيب عن أسئلة العملاء في أي وقت.</span><span class="en ">A chatbot answers customer questions at any time.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap grid g2">
+      <div>
+        <h2><span class="ar ">جرّب: كم توفّر الأتمتة؟</span><span class="en ">Try it: how much can automation save?</span></h2>
+        <p><span class="ar ">اكتب تكلفة عمل متكرر شهريًا (مثل مراجعة الفواتير)، وحرّك الشريط لتختار نسبة العمل الذي تقوم به الآلة. النتيجة مثال للشرح فقط.</span><span class="en ">Enter the monthly cost of a repeated task (like checking invoices) and move the slider to choose how much a machine does. The result is only an example.</span></p>
+      </div>
+      <div class="tool" id="saveCalc">
+        <div class="field"><label for="cost"><span class="ar ">التكلفة الشهرية</span><span class="en ">Monthly cost</span></label><input id="cost" type="number" min="0" value="20000"></div>
+        <div class="field"><label for="pct"><span class="ar ">نسبة الأتمتة:</span><span class="en ">Automation share:</span> <span id="pctVal">40%</span></label><input id="pct" type="range" min="0" max="90" value="40"></div>
+        <div class="result"><span><span class="ar ">التوفير في السنة</span><span class="en ">Savings per year</span></span><strong id="saveOut">0</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="grid g2">
+        <div class="card big"><h3><span class="ar ">المميزات</span><span class="en ">Benefits</span></h3><ul class="checks"><li><span class="ar ">سرعة أكبر في الخدمة.</span><span class="en ">Faster service.</span></li><li><span class="ar ">أخطاء أقل في الأعمال المتكررة.</span><span class="en ">Fewer mistakes in repeated work.</span></li><li><span class="ar ">حماية أفضل من الاحتيال.</span><span class="en ">Better protection from fraud.</span></li></ul></div>
+        <div class="card big"><h3><span class="ar ">المخاطر</span><span class="en ">Risks</span></h3><ul class="checks"><li><span class="ar ">قد يكون القرار غير عادل إذا كانت البيانات منحازة.</span><span class="en ">A decision may be unfair if the data is biased.</span></li><li><span class="ar ">صعوبة شرح سبب القرار للعميل.</span><span class="en ">Hard to explain a decision to a customer.</span></li><li><span class="ar ">خطر على خصوصية بيانات الناس.</span><span class="en ">A risk to people's data privacy.</span></li></ul></div>
+      </div>
+      <div class="box"><h3><span class="ar ">خلاصة الفصل</span><span class="en ">Chapter summary</span></h3>
+        <p><span class="ar ">يساعد الذكاء الاصطناعي البنوك على كشف الاحتيال وخدمة العملاء بسرعة، لكن يجب مراقبته حتى يكون عادلًا ويحمي الخصوصية.</span><span class="en ">AI helps banks catch fraud and serve customers fast, but it must be watched so it stays fair and protects privacy.</span></p></div>
+      <p class="note"><span class="ar ">المصادر المستخدمة في هذا الفصل:</span><span class="en ">Sources used in this chapter:</span> <a class="cite" href="references.html#r4">[4]</a></p>
+    </div>
+  </section>
+
+  <!-- ===== الفوتر ===== -->
+  <footer>
+    <div class="wrap cols">
+      <div>
+        <strong style="color:#fff"><span class="ar ">الذكاء الاصطناعي في الصناعة والمال والوظائف</span><span class="en ">AI in Industry, Finance & Jobs</span></strong>
+        <p><span class="ar ">بحث دراسي للصف الثاني الثانوي (البكالوريا).</span><span class="en ">A school research project for second-year secondary (Baccalaureate).</span></p>
+      </div>
+      <div>
+        <a href="index.html"><span class="ar ">البحث</span><span class="en ">Research</span></a>
+        <a href="industry.html"><span class="ar ">الصناعة</span><span class="en ">Industry</span></a>
+        <a href="finance.html"><span class="ar ">المال</span><span class="en ">Finance</span></a>
+        <a href="jobs.html"><span class="ar ">الوظائف</span><span class="en ">Jobs</span></a>
+        <a href="conclusion.html"><span class="ar ">النتائج والتوصيات</span><span class="en ">Results</span></a>
+        <a href="references.html"><span class="ar ">المراجع</span><span class="en ">References</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

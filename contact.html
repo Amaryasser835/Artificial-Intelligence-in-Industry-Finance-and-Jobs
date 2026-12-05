@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تواصل معنا | Contact</title>
+  <meta name="description" content="تواصل معنا">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-contact">
+
+  <!-- ===== الهيدر (نفس الكود في كل الصفحات) ===== -->
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="logo" href="index.html"><i></i><span class="ar ">الذكاء الاصطناعي</span><span class="en ">AI Impact</span></a>
+      <nav id="mainNav" aria-label="main">
+        <ul>
+          <li><a href="index.html"><span class="ar ">الرئيسية</span><span class="en ">Home</span></a></li>
+          <li><a href="industry.html"><span class="ar ">الصناعة</span><span class="en ">Industry</span></a></li>
+          <li><a href="finance.html"><span class="ar ">المال</span><span class="en ">Finance</span></a></li>
+          <li><a href="jobs.html"><span class="ar ">الوظائف</span><span class="en ">Jobs</span></a></li>
+          <li><a href="ethics.html"><span class="ar ">المخاطر والمستقبل</span><span class="en ">Risks & Future</span></a></li>
+          <li><a href="contact.html"><span class="ar ">تواصل معنا</span><span class="en ">Contact</span></a></li>
+        </ul>
+      </nav>
+      <div class="tools">
+        <button class="btn-lang" id="langBtn" type="button">English</button>
+        <button class="btn-menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero small">
+    <div class="wrap">
+      <span class="kicker"><span class="ar ">تواصل معنا</span><span class="en ">Contact</span></span>
+      <h1><span class="ar ">شاركنا رأيك أو سؤالك</span><span class="en ">Share your thoughts or questions</span></h1>
+      <p class="lead"><span class="ar ">املأ النموذج التالي. (النموذج تجريبي ولا يرسل بيانات لأي خادم.)</span><span class="en ">Fill in the form below. (The form is a demo and sends no data to any server.)</span></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap grid g2">
+      <div>
+        <h2><span class="ar ">عن المشروع</span><span class="en ">About the project</span></h2>
+        <p><span class="ar ">هذا الموقع مشروع دراسي عن أثر الذكاء الاصطناعي في الصناعة والمال والوظائف. اكتب اسم الفريق وأسماء الأعضاء هنا.</span><span class="en ">This site is a student project on AI's impact on industry, finance and jobs. Add your team name and member names here.</span></p>
+        <ul class="checks">
+          <li><span class="ar ">اسم الفريق: ...</span><span class="en ">Team name: ...</span></li>
+          <li><span class="ar ">المشرف: ...</span><span class="en ">Supervisor: ...</span></li>
+          <li><span class="ar ">الجامعة / المدرسة: ...</span><span class="en ">University / School: ...</span></li>
+        </ul>
+      </div>
+      <form class="tool" id="contactForm" novalidate>
+        <div class="field"><label for="name"><span class="ar ">الاسم</span><span class="en ">Name</span></label><input id="name" type="text" autocomplete="name"><div class="err" id="nameErr"></div></div>
+        <div class="field"><label for="email"><span class="ar ">البريد الإلكتروني</span><span class="en ">Email</span></label><input id="email" type="email" autocomplete="email" dir="ltr"><div class="err" id="emailErr"></div></div>
+        <div class="field"><label for="msg"><span class="ar ">رسالتك</span><span class="en ">Your message</span></label><textarea id="msg" rows="5"></textarea><div class="err" id="msgErr"></div></div>
+        <button class="btn" type="submit"><span class="ar ">إرسال</span><span class="en ">Send</span></button>
+        <p class="ok" id="formOk" hidden><span class="ar ">تم الإرسال (تجريبي). شكرًا لك!</span><span class="en ">Sent (demo). Thank you!</span></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===== الفوتر ===== -->
+  <footer>
+    <div class="wrap cols">
+      <div>
+        <strong style="color:#fff"><span class="ar ">الذكاء الاصطناعي في الصناعة والمال والوظائف</span><span class="en ">AI in Industry, Finance & Jobs</span></strong>
+        <p><span class="ar ">مشروع دراسي عن أثر الذكاء الاصطناعي على الاقتصاد وسوق العمل.</span><span class="en ">A student project on how AI is reshaping the economy and the job market.</span></p>
+      </div>
+      <div>
+        <a href="index.html"><span class="ar ">الرئيسية</span><span class="en ">Home</span></a>
+        <a href="industry.html"><span class="ar ">الصناعة</span><span class="en ">Industry</span></a>
+        <a href="finance.html"><span class="ar ">المال</span><span class="en ">Finance</span></a>
+        <a href="jobs.html"><span class="ar ">الوظائف</span><span class="en ">Jobs</span></a>
+        <a href="ethics.html"><span class="ar ">المخاطر والمستقبل</span><span class="en ">Risks & Future</span></a>
+        <a href="contact.html"><span class="ar ">تواصل معنا</span><span class="en ">Contact</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

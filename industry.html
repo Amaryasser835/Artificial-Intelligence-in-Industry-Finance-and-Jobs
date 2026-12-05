@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الصناعة | Industry</title>
+  <meta name="description" content="الذكاء الاصطناعي والصناعة">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-industry">
+
+  <!-- ===== الهيدر (نفس الكود في كل الصفحات) ===== -->
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="logo" href="index.html"><i></i><span class="ar ">الذكاء الاصطناعي</span><span class="en ">AI Impact</span></a>
+      <nav id="mainNav" aria-label="main">
+        <ul>
+          <li><a href="index.html"><span class="ar ">البحث</span><span class="en ">Research</span></a></li>
+          <li><a href="industry.html"><span class="ar ">الصناعة</span><span class="en ">Industry</span></a></li>
+          <li><a href="finance.html"><span class="ar ">المال</span><span class="en ">Finance</span></a></li>
+          <li><a href="jobs.html"><span class="ar ">الوظائف</span><span class="en ">Jobs</span></a></li>
+          <li><a href="conclusion.html"><span class="ar ">النتائج والتوصيات</span><span class="en ">Results</span></a></li>
+          <li><a href="references.html"><span class="ar ">المراجع</span><span class="en ">References</span></a></li>
+        </ul>
+      </nav>
+      <div class="tools">
+        <button class="btn-lang" id="langBtn" type="button">English</button>
+        <button class="btn-menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="mainNav">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero small">
+    <div class="wrap">
+      <span class="kicker"><span class="ar ">الفصل الأول</span><span class="en ">Chapter 1</span></span>
+      <h1><span class="ar ">الذكاء الاصطناعي والصناعة</span><span class="en ">AI and industry</span></h1>
+      <p class="lead"><span class="ar ">كيف تجعل الأنظمة الذكية المصانع أسرع وأكثر أمانًا وأقل في الأخطاء؟</span><span class="en ">How do smart systems make factories faster, safer and less error-prone?</span></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2><span class="ar ">أين يُستخدم في المصانع؟</span><span class="en ">Where is it used in factories?</span></h2>
+        <p><span class="ar ">اضغط على كل تبويب لتقرأ عن استخدام مختلف.</span><span class="en ">Click each tab to read about a different use.</span></p>
+      </div>
+      <div class="tool" data-tabs>
+        <div class="tabs" role="tablist">
+          <button class="tab" role="tab" aria-selected="true" data-target="t1"><span class="ar ">الصيانة</span><span class="en ">Maintenance</span></button>
+          <button class="tab" role="tab" aria-selected="false" data-target="t2"><span class="ar ">الجودة</span><span class="en ">Quality</span></button>
+          <button class="tab" role="tab" aria-selected="false" data-target="t3"><span class="ar ">الروبوتات</span><span class="en ">Robots</span></button>
+          <button class="tab" role="tab" aria-selected="false" data-target="t4"><span class="ar ">المخازن</span><span class="en ">Warehouses</span></button>
+        </div>
+        <div class="panel" id="t1"><h3><span class="ar ">إصلاح العطل قبل حدوثه</span><span class="en ">Fixing a fault before it happens</span></h3>
+          <p><span class="ar ">توضع حساسات على الآلة لقياس الحرارة والاهتزاز. عندما يتغير القياس عن المعتاد، ينبه النظام الفنيين ليصلحوا القطعة قبل أن تتوقف الآلة.</span><span class="en ">Sensors on a machine measure heat and vibration. When readings change from normal, the system warns technicians to fix the part before the machine stops.</span><a class="cite" href="references.html#r3">[3]</a></p></div>
+        <div class="panel" id="t2" hidden><h3><span class="ar ">كاميرا تفحص كل منتج</span><span class="en ">A camera checking every product</span></h3>
+          <p><span class="ar ">كاميرا متصلة ببرنامج ذكي تفحص كل منتج على خط الإنتاج وتكتشف الخدش والعيوب الصغيرة بسرعة، ولا تتعب مثل الإنسان.</span><span class="en ">A camera linked to smart software checks every product on the line and spots scratches and small defects quickly, and it does not get tired like a person.</span></p></div>
+        <div class="panel" id="t3" hidden><h3><span class="ar ">روبوتات بجانب العمال</span><span class="en ">Robots beside workers</span></h3>
+          <p><span class="ar ">تقوم الروبوتات بالأعمال المتكررة أو الخطرة مثل رفع الأشياء الثقيلة، ويتفرغ العامل للإشراف وحل المشكلات.</span><span class="en ">Robots do repeated or dangerous jobs like lifting heavy things, so workers can supervise and solve problems.</span></p></div>
+        <div class="panel" id="t4" hidden><h3><span class="ar ">توقع ما سيُباع</span><span class="en ">Predicting what will sell</span></h3>
+          <p><span class="ar ">يحلل النظام المبيعات السابقة ليتوقع الطلب، فيشتري المصنع المواد بالكمية المناسبة دون تخزين زائد.</span><span class="en ">The system studies past sales to predict demand, so the factory buys the right amount of materials without extra storage.</span></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap grid g2">
+      <div>
+        <h2><span class="ar ">خطوات تحويل المصنع إلى مصنع ذكي</span><span class="en ">Steps to a smart factory</span></h2>
+        <p><span class="ar ">التحويل يتم على مراحل، وليس في يوم واحد.</span><span class="en ">The change happens in stages, not in one day.</span></p>
+      </div>
+      <ol class="timeline">
+        <li><strong><span class="ar ">جمع البيانات</span><span class="en ">Collect data</span></strong><span class="ar ">تركيب حساسات وربط الآلات بشبكة.</span><span class="en ">Fit sensors and connect machines to a network.</span></li>
+        <li><strong><span class="ar ">تحليل البيانات</span><span class="en ">Analyse the data</span></strong><span class="ar ">معرفة أين يضيع الوقت وتقل الجودة.</span><span class="en ">Find where time is lost and quality drops.</span></li>
+        <li><strong><span class="ar ">تجربة صغيرة</span><span class="en ">Small trial</span></strong><span class="ar ">البدء بآلة واحدة وقياس النتيجة.</span><span class="en ">Start with one machine and measure.</span></li>
+        <li><strong><span class="ar ">التوسع</span><span class="en ">Expand</span></strong><span class="ar ">تعميم ما نجح وتدريب العاملين.</span><span class="en ">Spread what worked and train workers.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="grid g2">
+        <div class="card big"><h3><span class="ar ">المميزات</span><span class="en ">Benefits</span></h3><ul class="checks"><li><span class="ar ">أعطال أقل وتوقف أقل.</span><span class="en ">Fewer breakdowns and stops.</span></li><li><span class="ar ">جودة أعلى وهدر أقل.</span><span class="en ">Higher quality and less waste.</span></li><li><span class="ar ">أمان أكبر للعمال.</span><span class="en ">Greater safety for workers.</span></li></ul></div>
+        <div class="card big"><h3><span class="ar ">التحديات</span><span class="en ">Challenges</span></h3><ul class="checks"><li><span class="ar ">تكلفة الأجهزة والبرامج عالية.</span><span class="en ">Equipment and software are costly.</span></li><li><span class="ar ">الحاجة إلى تدريب العاملين.</span><span class="en ">Workers need training.</span></li><li><span class="ar ">بعض الوظائف اليدوية تقل.</span><span class="en ">Some manual jobs decrease.</span></li></ul></div>
+      </div>
+      <div class="box"><h3><span class="ar ">خلاصة الفصل</span><span class="en ">Chapter summary</span></h3>
+        <p><span class="ar ">الذكاء الاصطناعي يساعد المصانع على التنبؤ بالأعطال وفحص الجودة وتنظيم المخازن. فائدته كبيرة، لكنه يحتاج تكلفة وتدريبًا.</span><span class="en ">AI helps factories predict breakdowns, check quality and organise warehouses. Its benefit is large, but it needs money and training.</span></p></div>
+      <p class="note"><span class="ar ">المصادر المستخدمة في هذا الفصل:</span><span class="en ">Sources used in this chapter:</span> <a class="cite" href="references.html#r3">[3]</a></p>
+    </div>
+  </section>
+
+  <!-- ===== الفوتر ===== -->
+  <footer>
+    <div class="wrap cols">
+      <div>
+        <strong style="color:#fff"><span class="ar ">الذكاء الاصطناعي في الصناعة والمال والوظائف</span><span class="en ">AI in Industry, Finance & Jobs</span></strong>
+        <p><span class="ar ">بحث دراسي للصف الثاني الثانوي (البكالوريا).</span><span class="en ">A school research project for second-year secondary (Baccalaureate).</span></p>
+      </div>
+      <div>
+        <a href="index.html"><span class="ar ">البحث</span><span class="en ">Research</span></a>
+        <a href="industry.html"><span class="ar ">الصناعة</span><span class="en ">Industry</span></a>
+        <a href="finance.html"><span class="ar ">المال</span><span class="en ">Finance</span></a>
+        <a href="jobs.html"><span class="ar ">الوظائف</span><span class="en ">Jobs</span></a>
+        <a href="conclusion.html"><span class="ar ">النتائج والتوصيات</span><span class="en ">Results</span></a>
+        <a href="references.html"><span class="ar ">المراجع</span><span class="en ">References</span></a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
